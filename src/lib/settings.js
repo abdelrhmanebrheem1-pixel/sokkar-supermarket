@@ -7,7 +7,7 @@ export const SECTION_IDS = ['categories', 'featured', 'deals', 'best', 'latest',
 export const COLOR_KEYS = ['ink', 'navy', 'primary', 'primary_bright', 'accent', 'surface', 'white', 'muted'];
 
 export const DEFAULTS = {
-  brand: { name: 'سوبر ماركت سكر', tagline: 'كل احتياجات بيتك في مكان واحد', description: 'تسوّق احتياجاتك اليومية من البقالة والألبان والمجمدات والمشروبات والمنظفات وأكثر، بسهولة وسرعة.', logo: null, favicon: null },
+  brand: { name: 'ماركت الشرقاوي', tagline: 'كل احتياجات بيتك في مكان واحد', description: 'تسوّق احتياجاتك اليومية من البقالة والألبان والمجمدات والمشروبات والمنظفات وأكثر، بسهولة وسرعة.', logo: null, favicon: null },
   theme: {
     colors: { ink: '#2D1019', navy: '#65001D', primary: '#8B0028', primary_bright: '#B20B3C', accent: '#F7C83E', surface: '#FFF8F5', white: '#FFFFFF', muted: '#76666C' },
     font_display: 'Readex Pro', font_body: 'IBM Plex Sans Arabic', radius: 14,
@@ -16,7 +16,7 @@ export const DEFAULTS = {
   home: {
     sections: [
       { id: 'categories', enabled: true, title: 'تسوّق حسب القسم', layout: 'cards', limit: 12 },
-      { id: 'featured', enabled: true, title: 'اختيارات سكر', layout: 'carousel', limit: 12 },
+      { id: 'featured', enabled: true, title: 'اختيارات الشرقاوي', layout: 'carousel', limit: 12 },
       { id: 'deals', enabled: true, title: 'عروض اليوم', layout: 'carousel', limit: 12 },
       { id: 'best', enabled: true, title: 'الأكثر مبيعًا', layout: 'grid', limit: 8 },
       { id: 'latest', enabled: true, title: 'أحدث المنتجات', layout: 'grid', limit: 8 },
