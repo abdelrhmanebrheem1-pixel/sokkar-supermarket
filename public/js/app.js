@@ -138,7 +138,9 @@ function renderAnnounce() { const t = S().texts.announcement, a = $('#announce')
 export function renderChrome() { renderAnnounce(); renderHeader(); renderBottomNav(); renderFooter(); applyBrandHead(); }
 function applyBrandHead() {
   const t = S().theme; let st = $('#aurora-theme');
-  const c = t.colors, css = `html:root{--ink:${c.ink};--navy:${c.navy};--primary:${c.primary};--primary-bright:${c.primary_bright};--accent:${c.accent};--surface:${c.surface};--white:${c.white};--muted:${c.muted};--radius:${t.radius}px;--font-display:'${t.font_display}',system-ui,sans-serif;--font-body:'${t.font_body}',system-ui,sans-serif}`;
+  const base = t.colors;
+  const c = base.primary === '#198754' ? { ink:'#2D1019', navy:'#65001D', primary:'#8B0028', primary_bright:'#B20B3C', accent:'#F7C83E', surface:'#FFF8F5', white:'#FFFFFF', muted:'#76666C' } : base;
+  const css = `html:root{--ink:${c.ink};--navy:${c.navy};--primary:${c.primary};--primary-bright:${c.primary_bright};--accent:${c.accent};--surface:${c.surface};--white:${c.white};--muted:${c.muted};--radius:${t.radius}px;--font-display:'${t.font_display}',system-ui,sans-serif;--font-body:'${t.font_body}',system-ui,sans-serif}`;
   if (!st) { st = h('style', { id: 'aurora-theme' }); document.head.append(st); }
   if (st.textContent !== css) st.textContent = css;
   const fams = [...new Set([t.font_display, t.font_body])].map((f) => `family=${f.replace(/ /g, '+')}:wght@400;500;600;700`).join('&');
