@@ -1,5 +1,5 @@
 // Service Worker: كاش للأصول الثابتة فقط. لا يُخزَّن أي رد من /api (عدا الصور) ولا لوحة الإدارة.
-const VERSION = 'sokkar-v2';
+const VERSION = 'sharqawy-v3';
 const STATIC = `aurora-static-${VERSION}`, IMGS = `aurora-img-${VERSION}`;
 const SHELL = ['/offline.html', '/css/store.css', '/css/tokens.css', '/js/app.js', '/js/lib.js', '/icons/icon-192.png'];
 self.addEventListener('install', (e) => { e.waitUntil(caches.open(STATIC).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting())); });
