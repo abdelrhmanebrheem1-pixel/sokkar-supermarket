@@ -9,7 +9,7 @@ export const COLOR_KEYS = ['ink', 'navy', 'primary', 'primary_bright', 'accent',
 export const DEFAULTS = {
   brand: { name: 'سوبر ماركت سكر', tagline: 'كل احتياجات بيتك في مكان واحد', description: 'تسوّق احتياجاتك اليومية من البقالة والألبان والمجمدات والمشروبات والمنظفات وأكثر، بسهولة وسرعة.', logo: null, favicon: null },
   theme: {
-    colors: { ink: '#17251D', navy: '#153D2B', primary: '#198754', primary_bright: '#27A66A', accent: '#F4C542', surface: '#F5F7F3', white: '#FFFFFF', muted: '#68776D' },
+    colors: { ink: '#2D1019', navy: '#65001D', primary: '#8B0028', primary_bright: '#B20B3C', accent: '#F7C83E', surface: '#FFF8F5', white: '#FFFFFF', muted: '#76666C' },
     font_display: 'Readex Pro', font_body: 'IBM Plex Sans Arabic', radius: 14,
   },
   hero: { slides: [], autoplay: true, interval: 6 },
