@@ -7,8 +7,8 @@
   "scripts": {
     "dev": "wrangler dev",
     "deploy": "wrangler deploy",
-    "db:migrate:local": "wrangler d1 migrations apply market-elsharqawy-db --local",
-    "db:migrate:remote": "wrangler d1 migrations apply market-elsharqawy-db --remote",
+    "db:migrate:local": "wrangler d1 migrations apply sokkar-supermarket-db --local",
+    "db:migrate:remote": "wrangler d1 migrations apply sokkar-supermarket-db --remote",
     "test": "node --test --no-warnings tests/*.test.js",
     "icons": "python3 scripts/make_icons.py"
   },
