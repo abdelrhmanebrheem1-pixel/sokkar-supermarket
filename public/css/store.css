@@ -329,40 +329,84 @@ h1,h2,h3,h4{font-family:var(--font-display);line-height:1.3;margin:0;font-weight
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}.hero-bar button.on::after{animation:none;transform:scaleX(1)}}
 
 
-/* هوية سوبر ماركت سكر — واجهة تطبيق بسيطة */
-@media (max-width:720px){
-  .header{background:#79001f;color:#fff;border-bottom:0}
-  .header .brand,.header .icon-btn{color:#fff}
-  .header-row{height:64px;gap:8px}
-  .brand{justify-content:center;font-size:22px}
-  .brand img{height:42px;max-width:112px}
-  .hero{padding:12px 12px 4px}
-  .hero-box{aspect-ratio:1.12/1;border-radius:20px;background:#fff}
-  .hero-slide{align-items:flex-end}
-  .hero-slide img{object-fit:contain;background:#fff}
-  .hero-slide::before{background:linear-gradient(to top,rgba(65,0,20,.14),transparent 44%)}
-  .hero-copy{padding:14px 16px 38px}
-  .hero-copy h1,.hero-copy h2{font-size:24px}
-  .section{padding:20px 12px 4px}
-  .section-head{align-items:center;margin-bottom:12px}
-  .section-head h2{font-size:21px;font-weight:800}
-  .cats{grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}
-  .cat-card{aspect-ratio:1/1;border-radius:16px;background:#fff;color:#5f0019;border:1px solid #eadde1;box-shadow:0 3px 12px rgba(80,0,25,.08);align-items:flex-end}
-  .cat-card img{height:72%;object-fit:contain;inset:0 0 auto;background:#fff;padding:8px}
-  .cat-card::after{display:none}
-  .cat-card span:not(.cat-ph){width:100%;padding:7px 3px 9px;text-align:center;font-size:13px;line-height:1.35;color:#65001d;background:#fff}
-  .cat-card small{display:none}
-  .grid{gap:9px}
-  .pcard{border:1px solid #eee2e5;border-radius:15px;box-shadow:0 2px 10px rgba(70,0,20,.06)}
-  .pcard-img{background:#fff;aspect-ratio:1/1}
-  .pcard-img img{object-fit:contain;padding:8px}
-  .pcard-body{padding:9px}
-  .pcard-name{font-size:13px;min-height:2.7em}
-  .pcard .btn{min-height:36px;border-radius:10px}
-  .bottomnav{background:#79001f;border-top:0;box-shadow:0 -4px 16px rgba(50,0,15,.16)}
-  .bottomnav a{color:#f7e9ed;font-size:12px}
-  .bottomnav a .icon{width:23px;height:23px}
-  .bottomnav a.on{color:#ffd33d}
-  .bottomnav a.on::before{background:#ffd33d}
+
+
+/* Sokkar app-like storefront: selectors target the actual header/nav IDs */
+:root{--ink:#2D1019;--navy:#69001F;--primary:#850027;--primary-bright:#AD1740;--accent:#F6C945;--surface:#FFF9F6;--muted:#76656B}
+#header{position:sticky;top:0;z-index:60;background:#79001F;color:#fff;border:0;box-shadow:0 3px 14px rgba(70,0,20,.12)}
+#header .header-row{height:68px;max-width:100%;padding-inline:14px;gap:10px}
+#header .brand{color:#fff;flex:1;justify-content:center;font-size:23px;font-weight:800;gap:6px}
+#header .brand img{height:42px;max-width:92px;object-fit:contain}
+#header .brand span{max-width:150px}
+#header .icon-btn{color:#fff;width:40px;height:40px}
+#header .search{max-width:280px}
+#header .search input{background:#fff;border:0;height:42px}
+#header .actions{gap:0}
+#header .catnav{background:#79001F;border-color:rgba(255,255,255,.15)}
+#header .catnav a{color:#fff}
+#header .catnav a.on,#header .catnav a:hover{color:#FFD64D;border-color:#FFD64D}
+.hero{padding-block:14px 6px}
+.hero-box{aspect-ratio:16/7;border-radius:18px;background:#fff;box-shadow:0 4px 18px rgba(70,0,20,.08)}
+.hero-slide img{object-fit:contain;object-position:center;background:#fff}
+.hero-slide::before{background:linear-gradient(to top,rgba(69,0,20,.38),rgba(69,0,20,0) 65%)}
+.hero-copy{padding:clamp(16px,3vw,32px);padding-bottom:46px}
+.hero-copy h1,.hero-copy h2{font-size:clamp(23px,4vw,42px)}
+.section{padding-block:22px 8px}
+.section-head{align-items:center;margin-bottom:12px}
+.section-head h2{font-weight:800}
+.cats{gap:12px}
+.cat-card{background:#fff;color:#65001D;border:1px solid #EBDDE1;box-shadow:0 3px 12px rgba(70,0,20,.07);aspect-ratio:1/1;align-items:flex-end}
+.cat-card img{height:72%;object-fit:contain;inset:0 0 auto;background:#fff;padding:8px}
+.cat-card::after{display:none}
+.cat-card>span:not(.cat-ph){width:100%;z-index:2;background:#fff;color:#65001D;text-align:center;padding:8px 5px 10px;font-size:15px;font-weight:800}
+.cat-card small{display:none}
+.pcard{border:1px solid #EFE3E6;border-radius:16px;box-shadow:0 3px 12px rgba(70,0,20,.06)}
+.pcard-img{background:#fff}
+.pcard-img img{object-fit:contain;padding:9px}
+.pcard-body{padding:10px 12px 12px}
+.pcard-name{font-weight:700}
+.price b{color:#850027}
+.pcard .btn-primary{background:#850027;border-radius:11px}
+#bottom-nav.bottomnav{background:#79001F;border:0;box-shadow:0 -4px 18px rgba(60,0,20,.18)}
+#bottom-nav.bottomnav a{color:#F9E9EE;font-size:12px;font-weight:700;gap:3px}
+#bottom-nav.bottomnav a .icon{width:24px;height:24px}
+#bottom-nav.bottomnav a.on{color:#FFD64D}
+#bottom-nav.bottomnav a.on::before{background:#FFD64D;height:3px}
+#footer .footer{background:#69001F}
+@media(max-width:720px){
+  :root{--header-h:64px}
+  body{padding-bottom:calc(var(--bottom-nav-h) + env(safe-area-inset-bottom))}
+  #header .header-row{height:64px;padding-inline:10px;gap:6px}
+  #header .brand{font-size:20px;max-width:none}
+  #header .brand img{height:36px;max-width:70px}
+  #header .brand span{max-width:110px}
+  #header .search{display:none}
+  #header .desk{display:none}
+  #header .icon-btn{width:36px;height:38px}
+  #header .actions{margin-inline-start:0}
+  .hero{padding:12px 12px 2px}
+  .hero-box{aspect-ratio:1.12/1;border-radius:18px}
+  .hero-slide img{object-fit:contain;padding:0;background:#fff}
+  .hero-slide::before{background:linear-gradient(to top,rgba(69,0,20,.20),transparent 48%)}
+  .hero-copy{padding:12px 14px 38px}
+  .hero-copy h1,.hero-copy h2{font-size:23px}
+  .hero-copy p{font-size:13px}
+  .hero-bar{bottom:12px;inset-inline:14px}
+  .section{padding:18px 12px 4px}
+  .section-head h2{font-size:20px}
+  .cats{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+  .cat-card{aspect-ratio:1/1;border-radius:14px}
+  .cat-card img{height:70%;padding:6px}
+  .cat-card>span:not(.cat-ph){font-size:12px;line-height:1.3;padding:6px 2px 8px}
+  .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+  .pcard{border-radius:13px}
+  .pcard-img{aspect-ratio:1/1}
+  .pcard-img img{padding:7px}
+  .pcard-body{padding:8px}
+  .pcard-name{font-size:13px;min-height:2.6em}
+  .price b{font-size:16px}
+  .pcard .btn{min-height:36px;font-size:13px;padding-inline:8px}
+  #bottom-nav.bottomnav{height:calc(66px + env(safe-area-inset-bottom))}
+  #bottom-nav.bottomnav a{font-size:11px}
 }
-@media (min-width:721px){.hero-box{aspect-ratio:16/7}}
+@media(min-width:721px){.hero-box{aspect-ratio:16/6}}
