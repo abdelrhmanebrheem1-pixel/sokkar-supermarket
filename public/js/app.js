@@ -119,7 +119,7 @@ function renderHeader() {
 function renderBottomNav() {
   const p = location.pathname, cc = cartCount();
   const item = (href, ic, label, on, extra) => h('a', { href, 'data-link': '', class: on ? 'on' : '', 'aria-current': on ? 'page' : null }, icon(ic), label, extra);
-  clear($('#bottomnav')).append(
+  clear($('#bottom-nav')).append(
     item('/', 'home', 'الرئيسية', p === '/'), item('/categories', 'grid', 'الأقسام', p === '/categories' || p.startsWith('/c/')),
     item('/search', 'search', 'البحث', p === '/search'), item('/cart', 'cart', 'السلة', p === '/cart' || p === '/checkout', cc ? h('span', { class: 'dot' }, cc) : null),
     item(state.user ? '/account/orders' : '/track', 'orders', 'طلباتي', p.startsWith('/account') || p.startsWith('/order') || p === '/track'));
